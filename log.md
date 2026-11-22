@@ -1,5 +1,13 @@
 # Operations Log
 
+## [2026-11-23] CONTENT | New post: Playing or Picking On? How to Tell If One Cat Is Bullying Another
+
+- Added short comic-story post targeting "how to tell if one cat is bullying another" / "cats playing or fighting" queries, not previously covered
+- Four-panel comic (owner thinks the cats are playing tag -> one cat hiding on the fridge -> noting who chases and who gets blocked -> log shows one cat guarding the hallway, add a second litter box), three takeaways, CTA for the Behavior Notes / Appetite Level / Litter Box Visits columns with the standard Paddle checkout link
+- Added linked `<h2>` section to pillar-guide.html ("Telling Rough Play From Bullying") before the FAQ section
+- Hero photo: two black cats side by side on a carpet (halseike, CC BY 2.0)
+- Passes `validate_post.py`; site rebuilt via `build_site.py`; full unittest suite passes (55 tests)
+
 ## [2026-11-16] CONTENT | New post: New Kitten, Grumpy Resident: What to Track When Introducing a New Cat
 
 - Added short comic-story post targeting "what to track when introducing a new cat" / "new cat introduction resident cat stress" queries, not previously covered
