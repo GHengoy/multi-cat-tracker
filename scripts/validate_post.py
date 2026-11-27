@@ -6,7 +6,7 @@ from pathlib import Path
 MIN_WORD_COUNT = 500
 MIN_STORY_WORD_COUNT = 120  # comic-style story posts are short on purpose
 
-REQUIRED_CHECKOUT_ATTR = "data-paddle-price-id"
+REQUIRED_CHECKOUT_ATTR = "etsy.com/listing/"
 
 DENYLISTED_PHRASES = [
     "should administer",
@@ -41,7 +41,7 @@ def validate_post(html: str) -> list[str]:
             errors.append(f"contains denylisted phrase: '{phrase}'")
 
     if REQUIRED_CHECKOUT_ATTR not in lowered:
-        errors.append(f"missing a {REQUIRED_CHECKOUT_ATTR} checkout trigger")
+        errors.append(f"missing a {REQUIRED_CHECKOUT_ATTR} buy link")
 
     return errors
 

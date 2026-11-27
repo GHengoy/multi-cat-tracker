@@ -132,18 +132,5 @@
 <p><a href="https://multi-cat-tracker.beehiiv.com/subscribe">Get an email when new guides go live</a></p>
 <p>&copy; 2026 <a href="/">SimpleTrackers</a> &middot; <a href="/about.html">About</a> &middot; <a href="/contact.html">Contact</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></p>
 </div></footer>
-<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
-<script>
-  Paddle.Initialize({ token: "live_2c65c91a22a9d6a12b1872dcedb" });
-  document.addEventListener("click", function (event) {
-    var trigger = event.target.closest("[data-paddle-price-id]");
-    if (!trigger) return;
-    event.preventDefault();
-    Paddle.Checkout.open({
-      settings: { successUrl: "https://ghengoy.github.io/multi-cat-tracker/thank-you-bbylbimjkt0u.html" },
-      items: [{ priceId: trigger.dataset.paddlePriceId, quantity: 1 }]
-    });
-  });
-</script>
 </body>
 </html>
